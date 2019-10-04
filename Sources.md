@@ -253,7 +253,7 @@ Spotsylvania County, Virginia Voting District Maps. (n.d.). Retrieved September 
 #### 179 Stafford County
 Stafford County GIS Office. (2013, September 5). Stafford County Districts, Precincts & Polling Locations. Retrieved from https://staffordcountyva.gov/DocumentCenter/View/1074/New-Election-Districts-Precincts
 #### 181 Surry County
-Surry County Board of Supervisors. Election districts, precincts, and places (2011). Surry, Virginia: Surry County Code of Ordinances. Retrieved from https://library.municode.com/va/surry_county/codes/code_of_ordinances?nodeId=PTIGEOR_CH8EL_ARTIIELDIPRPL
+Election districts, precincts, and places. Surry County Code § 8-19–62 (Ord. of 7-24-2003, § 6-44.2). Retrieved from https://library.municode.com/va/surry_county/codes/code_of_ordinances?nodeId=PTIGEOR_CH8EL_ARTIIELDIPRPL
 #### 183 Sussex County
 
 #### 185 Tazewell County
