@@ -1,7 +1,7 @@
 ###	Individual Locality Resources
 |001-069|071-141|143-570|580-840|
 |---|---|---|---|
-|[001 Accomack County](#accomack-county)|[071 Giles County](#giles-county)|[143 Pittsylvania County](#pittsylvania-county)|[580 Covington City](#covington-city)|
+|[001 Accomack County](https://github.com/erikalopresti/virginia-voting-precincts/wiki/Sources#001-accomack-county)|[071 Giles County](#giles-county)|[143 Pittsylvania County](#pittsylvania-county)|[580 Covington City](#covington-city)|
 |[003 Albemarle County](#albemarle-county)|[073 Gloucester County](#gloucester-county)|[145 Powhatan County](#powhatan-county)|[590 Danville City](#danville-city)|
 |[005 Alleghany County](#alleghany-county)|[075 Goochland County](#goochland-county)|[147 Prince Edward County](#prince-edward-county)|[595 Emporia City](#emporia-city)|
 |[007 Amelia County](#amelia-county)|[077 Grayson County](#grayson-county)|[149 Prince George County](#prince-george-county)|[600 Fairfax City](#fairfax-city)|
