@@ -345,6 +345,7 @@ City of Petersburg, VA Ward Map and Polling Centers. (n.d.). Retrieved from http
 #### 735 Poquoson City
 Poquoson City Council. Precincts, 30–1 § (2011). Poquoson, Virginia. Retrieved from https://library.municode.com/va/poquoson/codes/code_of_ordinances?nodeId=PTIICOOR_CH30EL_S30-1PR
 #### 740 Portsmouth City
+Portsmouth City Voter Registration & Elections. Voting Precincts. Retrieved from https://www.portsmouthva.gov/492/Voting-Precinct-Information
 Portsmouth, Virginia House Districts & Polling Locations. (2019). Retrieved from http://portsmouthva.gov/DocumentCenter/View/6489/House-Districts-2019
 #### 750 Radford City
 Ordinance Establishing New Precinct and Polling Place (New River Precinct). (2018). Retrieved from https://www.radfordva.gov/DocumentCenter/View/3062/Ordinance-Establishing-New-Precinct-and-Polling-Place-New-River-Precinct-1707
