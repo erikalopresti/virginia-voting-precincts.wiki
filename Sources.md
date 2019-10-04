@@ -37,11 +37,11 @@
 |[069 Frederick County](#069-frederick-county)|[141 Patrick County](#141-patrick-county)|[570 Colonial Heights City](#570-colonial-heights-city)||
   
 #### 001 Accomack County
-  Accomack County Department of Planning and Community Development. (2011, March 26). Accomack County Virginia Precincts and Polling Locations. Retrieved from https://www.co.accomack.va.us/departments/registrar/precincts-and-polling-locations
+Accomack County Department of Planning and Community Development. (2011, March 26). Accomack County Virginia Precincts and Polling Locations. Retrieved from https://www.co.accomack.va.us/departments/registrar/precincts-and-polling-locations
 #### 003 Albemarle County
-  Albemarle County Office of Geographic Data Services. (2019, February 9). Voter Precincts. Retrieved from http://www.albemarle.org/department.asp?department=gds&relpage=3914#Political
+Albemarle County Office of Geographic Data Services. (2019, February 9). Voter Precincts. Retrieved from http://www.albemarle.org/department.asp?department=gds&relpage=3914#Political
 
-Albemarle Board of Supervisors. Ordinance No. 18-2(2), 2 § (2018). Charlottesville, Virginia: Albemarle County Code. Retrieved from https://library.municode.com/va/albemarle_county/ordinances/code_of_ordinances?nodeId=978605
+Albemarle County Code art. I, § 2-100–107 (Ord. No. 11-2(2), § 2, 5-4-2011). Retrieved from https://library.municode.com/va/albemarle_county/ordinances/code_of_ordinances?nodeId=978605
 #### 005 Alleghany County
 Alleghany County 2011 districts and precincts. (2011). Retrieved from http://www.co.alleghany.va.us/wp-content/uploads/2016/08/magisterial.districts.pdf
 #### 007 Amelia County
@@ -88,7 +88,7 @@ Carroll County GIS map, voting districts layer. Retrieved from https://carrollco
   
 Election Districts and Precincts. Carroll County Code § 29-1–8 (5-9-2011). Retrieved from https://ecode360.com/16059843
 #### 036 Charles City County
-Charles City Board of Supervisors. Elections, 14 § (2011). The Code of the County of Charles City. Retrieved from https://library.municode.com/va/charles_city_county/codes/code_of_ordinances?nodeId=COOR_CH14EL_ARTIIIELDI
+Districts described. Charles City County Code art. III, § 14 (Ord. of 5-24-2011). The Code of the County of Charles City. Retrieved from https://library.municode.com/va/charles_city_county/codes/code_of_ordinances?nodeId=COOR_CH14EL_ARTIIIELDI_S14-45DIDE
 #### 037 Charlotte County
 Charlotte County Voter Registration. (2011, August 8). Charlotte Final Redistricting Plan - Precincts. Retrieved from http://www.charlotteva.com/pdfs/Voting_precincts.pdf
 #### 041 Chesterfield County
@@ -96,8 +96,7 @@ Voting Precinct Boundaries in Chesterfield County, VA. (2019, September 18). Ret
 #### 043 Clarke County
 Clarke County GIS. (n.d.). Clarke County MapsOnline. Retrieved September 26, 2019, from https://www.mapsonline.net/clarkecounty/
 #### 045 Craig County
-Craig County Board of Supervisors. Election districts and precinct boundaries, 11–09 § (2016). New Castle, Virginia: Code of Ordinances for Craig County. Retrieved from http://craigcountyva.gov/wp-content/uploads/2018/08/Chapter-18-Elections-1.pdf
-
+Election districts and precinct boundaries. Craig County Code § 18-26–11 (Ord. No. 11–09, 7-7-2011). Retrieved from http://craigcountyva.gov/wp-content/uploads/2018/08/Chapter-18-Elections-1.pdf
 #### 047 Culpeper County
 Culpeper County Virginia Voting Precinct Map. (2019, March 6). Retrieved from http://www.voteinculpeper.info/map-expanded/
   
@@ -105,7 +104,7 @@ Culpeper County OnlineGIS map, Retrieved from http://www.onlinegis.net/CulpeperC
 #### 049 Cumberland County
 Cumberland County Redistricting Committee. (2011). Cumberland County Magisterial District Map. Retrieved from https://www.cumberlandcounty.virginia.gov/sites/default/files/2017-10/Registrar_Redistricting_2010.pdf
 #### 051 Dickenson County
-Dickenson County Board of Supervisors. (2011, August 23). Ordinance Book No. 2. Retrieved from https://dickensonva.org/DocumentCenter/View/17/Ordinance-Book-2
+Dickenson County Code § 2-3 (Ord. Book No. 2, 8-23-2011). Retrieved from https://dickensonva.org/DocumentCenter/View/17/Ordinance-Book-2
 
 Dickenson County Board of Supervisors. (2013, February 23). Meeting Minutes. Retrieved from https://www.dickensonva.org/DocumentCenter/View/1655/BoS-Minutes---2013---0226
 #### 053 Dinwiddie County
@@ -134,6 +133,8 @@ Election Precincts, Boundaries. Frederick County Code art II, § 7-4 (amend. 5-2
 
 #### 075 Goochland County
 Goochland County Virginia Official Electoral Map. (2013). Retrieved from https://www.goochlandva.us/DocumentCenter/View/477/Goochland-County-Voting-Districts-PDF
+
+Description of precincts. Goochland County Code § 2–64 (Ord. of 5-3-2011(1), § 1). Retrieved from https://library.municode.com/va/goochland_county/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIBOSUSCBOEL_DIV3PRPOPL_S2-64DEPR
 #### 077 Grayson County
 
 #### 079 Greene County
@@ -183,9 +184,7 @@ Madison County WebGIS map, voting districts and polling places layers. Retrieved
 #### 115 Mathews County
 Mathews County Voter Registrar. (n.d.). Mathews County, VA Voting Precincts. Retrieved September 19, 2019, from http://www.mathewscountyva.gov/government/voter-registrar-s-office/precinct-information
   
-Boundaries of precincts. Mathews County Code § 44-5 (5-25-1971). Retrieved from https://ecode360.com/8426450
-
-Mathews County Board of Supervisors. Boundaries of precincts, 44–5 § (2001). Mathews, Virginia: Mathews County Code of Ordinances. Retrieved from https://ecode360.com/8426450
+Boundaries of precincts. Mathews County Code § 44-5 (Code 1971 § 3, 6-1-1971). Retrieved from https://ecode360.com/8426450
 #### 117 Mecklenburg County
 Mecklenburg County Registrar’s Office. (2011). Mecklenburg County, Virginia Voter District Map 2011. Retrieved from https://www.mecklenburgva.com/voter-district-map.aspx
 #### 119 Middlesex County
@@ -199,15 +198,15 @@ New Kent County Virginia Districts, Precincts & Polling Places. (2011, August 5)
 #### 131 Northampton County
 Northampton County Voting Districts September 2018. (2018, September). Retrieved from https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Voter Registration and Elections/map Voting Districts and polling places 2018.pdf
   
-Northampton County Code § 32.01 (Am. Ord. passed 7-10-2018) Election districts. Retrieved from http://library.amlegal.com/nxt/gateway.dll/Virginia/northampton_co_va/titleiiiadministration/chapter32elections?f=templates$fn=default.htm$3.0$vid=amlegal:northamptonco_va$anc=JD_32.01
+Northampton County Code § 32.01 (Am. Ord. passed 7-10-2018). Retrieved from http://library.amlegal.com/nxt/gateway.dll/Virginia/northampton_co_va/titleiiiadministration/chapter32elections?f=templates$fn=default.htm$3.0$vid=amlegal:northamptonco_va$anc=JD_32.01
 #### 133 Northumberland County
-Precincts. Northumberland County Code art II, § 9-4–6 (2011). Retrieved from https://ecode360.com/7758605
+Northumberland County Code art II, § 9-4–6 (2011). Retrieved from https://ecode360.com/7758605
 #### 135 Nottoway County
 
 #### 139 Page County
 Page County GIS Office. (2017, April). Page County Voting District Maps. Retrieved from https://www.pagecounty.virginia.gov/309/Voting-District-Maps
   
-Election districts. Page County Code § 12-1–3 (4-19-2011). Retrieved from https://ecode360.com/9198416
+Page County Code § 12-1–3 (4-19-2011). Retrieved from https://ecode360.com/9198416
 #### 141 Patrick County
 West Piedmont Planning District Commission. (2013, June). Patrick County Voting District & Precincts. Retrieved from https://www.co.patrick.va.us/content/uploads/PDF/2013%20Voting%20Precinct%20map.pdf
 #### 143 Pittsylvania County
@@ -231,11 +230,11 @@ Richmond County Code § 30-17 (4-25-2011) Election district boundaries. Retrieve
 #### 161 Roanoke County
 Roanoke County Open Data. (2019, September 20). Voting Precincts. Retrieved from https://data.roanokecountyva.gov/datasets/voting-precincts
 #### 163 Rockbridge County
-Rockbridge County Board of Supervisors. Precinct boundaries., 11–33 § (2013). Lexington, Virginia: Rockbridge County Code. Retrieved from http://www.co.rockbridge.va.us/DocumentCenter/View/212/Chapter11
+Precinct boundaries. Rockbridge County Code § 11–33 (Ord. of 8-28-17). Retrieved from http://www.co.rockbridge.va.us/DocumentCenter/View/212/Chapter11
 #### 165 Rockingham County
 Rockingham County GIS. (n.d.). Election Districts. Retrieved September 24, 2019, from https://www.rockinghamcountyva.gov/659/GIS-Data-Downloads
 
-Rockingham County Board of Supervisors. Ordinance No. PCO 18-10, 6A-6–7 § (2018). Harrisonburg, Virginia: Rockingham County Code. Retrieved from https://library.municode.com/va/rockingham_county/ordinances/code_of_ordinances?nodeId=909700
+Rockingham County Code § 6A-6–7 (Ord. No. PCO 18-10, 8-8-2018). Retrieved from https://library.municode.com/va/rockingham_county/ordinances/code_of_ordinances?nodeId=909700
 #### 167 Russell County
 
 #### 169 Scott County
@@ -285,11 +284,11 @@ Open Data Group for the City of Alexandria Virginia. (2019, July 25). City of Al
 
 Proposed Precinct Changes in Alexandria. (2015, November 20). Retrieved from https://www.alexandriava.gov/news_display.aspx?id=82566
 #### 515 Bedford City
-Bedford Town Council. Town wards and polling places, 2–451 § (2005). Bedford, Virginia: Bedford Code of Ordinances. Retrieved from https://library.municode.com/va/bedford/codes/code_of_ordinances?nodeId=PTIITHCO_CH2AD_ARTVIEL_S2-451TOWAPOPL
+
 #### 520 Bristol City
-Bristol City Council. Elections, Article II. Wards, 30-26–29 § (2013). Bristol, Virginia: Bristol Code of Ordinances. Retrieved from https://library.municode.com/va/bristol/codes/code_of_ordinances?nodeId=PTIICO_CH30EL_ARTIIWA
+Bristol City Code art. II, § 30-26–29 (Ord. No. 13.07, 6-11-13). Bristol, Virginia: Bristol Code of Ordinances. Retrieved from https://library.municode.com/va/bristol/codes/code_of_ordinances?nodeId=PTIICO_CH30EL_ARTIIWA
 #### 530 Buena Vista City
-Buena Vista City Council. Elections, Article III. Wards, 12-42–44 § (1981). Buena Vista, Virginia: Buena Vista Code of Ordinances. Retrieved from https://library.municode.com/va/buena_vista/codes/code_of_ordinances?nodeId=PTIICOOR_CH12EL_ARTIIIWA
+Buena Vista City Code art. III, § 12-42–43 (Code 1967, § 8-1–2; Code 1981, § 7-16–17). Buena Vista, Virginia: Buena Vista Code of Ordinances. Retrieved from https://library.municode.com/va/buena_vista/codes/code_of_ordinances?nodeId=PTIICOOR_CH12EL_ARTIIIWA
 #### 540 Charlottesville City
 Charlottesville Open Data. (2018, January 12). City of Charlottesville Voting Precinct Boundaries. Retrieved from https://opendata.charlottesville.org/datasets/voting-precinct-area
 #### 550 Chesapeake City
@@ -299,41 +298,41 @@ Chesapeake Virginia GIS. (2019, September 19). Voting precincts in the City of C
 #### 570 Colonial Heights City
 City of Colonial Heights Virginia Voting Precincts Map. (2012, June 25). Retrieved from https://www.colonialheightsva.gov/DocumentCenter/View/1163/Colonial-Heights-Voting-Precincts
 
-Elections. Colonial Heights Virginia City Code § 23-2–6 (Ord. 94-20, 11-7-1994). Retrieved from https://ecode360.com/9337960
+Colonial Heights Virginia City Code § 23-2–6 (Ord. 94-20, 11-7-1994). Retrieved from https://ecode360.com/9337960
 #### 580 Covington City
-Covington City Council. Electoral district boundaries, 16–21 § (1991). Covington, Virginia: Covington Code of Ordinances. Retrieved from https://library.municode.com/va/covington/codes/code_of_ordinances?nodeId=PTIICOOR_CH16EL_ARTIIELDI_S16-21ELDIBO
+Electoral district boundaries. Covington City Code art. II, § 16–21 (Code 1992, § 11-28; Ord. No. O-91-08, § 1, 5-14-1991). Retrieved from https://library.municode.com/va/covington/codes/code_of_ordinances?nodeId=PTIICOOR_CH16EL_ARTIIELDI_S16-21ELDIBO
 #### 595 Emporia City
 City of Emporia Voter Registrar. (n.d.). Emporia Voting Districts. Retrieved September 26, 2019, from https://www.ci.emporia.va.us/sites/emporiava/files/uploads/votingdistricts.pdf
 #### 600 Fairfax City
 City of Fairfax Virginia. (n.d.). City Polling Locations. Retrieved September 25, 2019, from https://www.fairfaxva.gov/government/voter-registration/how-to-vote/city-polling-locations
 #### 610 Falls Church City
-Falls Church City Council. Elections, 2-21–25 § (2011). Falls Church, Virginia: Falls Church Code of Ordinances. Retrieved from https://library.municode.com/va/falls_church/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIIEL
+Falls Church City Code art. II, § 2-21–25 (Ord. No. 1870, 12-12-11). Retrieved from https://library.municode.com/va/falls_church/codes/code_of_ordinances?nodeId=PTIICOOR_CH2AD_ARTIIEL
 #### 620 Franklin City
-Election Districts and Polling Places. Franklin City Code art. II, § 7.5-16–29 (Ord. of 8-8-2011). Retrieved from https://ecode360.com/28934132
+Franklin City Code art. II, § 7.5-16–29 (Ord. of 8-8-2011). Retrieved from https://ecode360.com/28934132
 #### 630 Fredericksburg City
 City of Fredericksburg, VA Map of Wards. (2019, May 30). Retrieved September 25, 2019, from https://www.fredericksburgva.gov/DocumentCenter/View/15313/Official-Wards_24X36_2019  
 
-Election districts. Fredericksburg City Code § 30-1–4 (Ord. No. 11-34, 11-22-2011). Retrieved from https://ecode360.com/28842255
+Fredericksburg City Code § 30-1–4 (Ord. No. 11-34, 11-22-2011). Retrieved from https://ecode360.com/28842255
 #### 640 Galax City
-Voting Precincts. Galax City Code art II, § 1-14 (1990). Retrieved from https://ecode360.com/6549008
+Galax City Code art II, § 1-14 (1990). Retrieved from https://ecode360.com/6549008
 #### 650 Hampton City
 City of Hampton Precinct Information. (2019, May 6). Retrieved from https://hampton.gov/DocumentCenter/View/1422/PRECINCT-INFORMATION  
 
-Precinct Boundaries. Hampton City Code art. II, § 12-21–50 (2018). Retrieved from https://library.municode.com/va/hampton/codes/code_of_ordinances?nodeId=CO_CH12EL_ARTIIPRBO  
+Hampton City Code art. II, § 12-21–50 (Ord. No. 1319, 12-13-01; Ord. No. 1320, 12-13-01; Ord. No. 1447, 11-15-06). Retrieved from https://library.municode.com/va/hampton/codes/code_of_ordinances?nodeId=CO_CH12EL_ARTIIPRBO  
 
 Hampton, Virginia 2nd and 3rd Congressional Districts. (2014, October 6). Retrieved from https://hampton.gov/DocumentCenter/View/1423/2nd-and-3rd-Congressional-Districts
 #### 660 Harrisonburg City
 City of Harrisonburg Voter Registrar. (n.d.). Voting Districts & Precincts. Retrieved September 25, 2019, from https://harrisonburg.maps.arcgis.com/apps/webappviewer/index.html?id=76fd384bc4c54343b366478566191928
 #### 670 Hopewell City
-Hopewell City Council. Election districts, 13-22–28 § (2011). Hopewell, Virginia: Hopewell Code of Ordinances. Retrieved from https://library.municode.com/va/hopewell/codes/code_of_ordinances?nodeId=COCI_CH13EL_ARTIIELDI
+Hopewell City Code art. II, § 13-21–28 (Ord. No. 2011-15, 10-18-11). Hopewell, Virginia: Hopewell Code of Ordinances. Retrieved from https://library.municode.com/va/hopewell/codes/code_of_ordinances?nodeId=COCI_CH13EL_ARTIIELDI
 #### 678 Lexington City
-Elections. Lexington City Code § 40-1–3 (Ord. 05-2 § 2-2, 1970). Retrieved from https://ecode360.com/9733420
+Lexington City Code § 40-1–3 (Ord. 05-2 § 2-2, 1970). Retrieved from https://ecode360.com/9733420
 #### 680 Lynchburg City
 City of Lynchburg GIS. (2017, November 22). Voting Precincts. Retrieved from http://data-cityoflynchburg.opendata.arcgis.com/datasets/voting-precincts
 #### 683 Manassas City
-Manassas City Council. Precincts established, 50–1 § (2017). Manassas, Virginia: Manassas Code of Ordinances. Retrieved from https://library.municode.com/va/manassas/codes/code_of_ordinances?nodeId=PTIICOOR_CH50EL_S50-1PRES
+Manassas City Code § 50–1 (Code 1978, § 8-1; Ord. No. O-2017-08, 2-13-2017). Retrieved from https://library.municode.com/va/manassas/codes/code_of_ordinances?nodeId=PTIICOOR_CH50EL_S50-1PRES
 #### 685 Manassas Park City
-Manassas Park City Council. Voting Places, 2–2 § (2015). Manassas Park, Virginia: Manassas Park Code of Ordinances. Retrieved from https://library.municode.com/va/manassas_park/codes/code_of_ordinances?nodeId=COCI_CH2AD_ARTIINGE_S2-2VOPL
+Manassas Park City Code § 2–2 (Ord. No. 15-1700-964 § 2, 2-24-15). Retrieved from https://library.municode.com/va/manassas_park/codes/code_of_ordinances?nodeId=COCI_CH2AD_ARTIINGE_S2-2VOPL
 #### 690 Martinsville City
 
 #### 700 Newport News City
@@ -341,18 +340,23 @@ City of Newport News Virginia. (2019). Newport News Election Locations. Retrieve
 #### 710 Norfolk City
 City of Norfolk GIS. (2019, June 27). Election Precincts. Retrieved from http://norfolkgisdata-orf.opendata.arcgis.com/datasets/election-precincts
 #### 720 Norton City
-Norton City Council. Elections, 6 § (2007). Norton, Virginia: Norton Code of Ordinances. Retrieved from https://library.municode.com/va/norton/codes/code_of_ordinances?nodeId=CO_CH6EL
+Norton City Code § 6-1–2 (Code 1975, § 1-7). Retrieved from https://library.municode.com/va/norton/codes/code_of_ordinances?nodeId=CO_CH6EL
 #### 730 Petersburg City
 City of Petersburg, VA Ward Map and Polling Centers. (n.d.). Retrieved from http://www.petersburg-va.org/DocumentCenter/View/4671/WardMap
 #### 735 Poquoson City
-Poquoson City Council. Precincts, 30–1 § (2011). Poquoson, Virginia. Retrieved from https://library.municode.com/va/poquoson/codes/code_of_ordinances?nodeId=PTIICOOR_CH30EL_S30-1PR
+Poquoson City Code § 30–1 (Code 1982, § 8-1). Retrieved from https://library.municode.com/va/poquoson/codes/code_of_ordinances?nodeId=PTIICOOR_CH30EL_S30-1PR
 #### 740 Portsmouth City
 Portsmouth City Voter Registration & Elections. Voting Precincts. Retrieved from https://www.portsmouthva.gov/492/Voting-Precinct-Information
+
 Portsmouth, Virginia House Districts & Polling Locations. (2019). Retrieved from http://portsmouthva.gov/DocumentCenter/View/6489/House-Districts-2019
 #### 750 Radford City
 Ordinance Establishing New Precinct and Polling Place (New River Precinct). (2018). Retrieved from https://www.radfordva.gov/DocumentCenter/View/3062/Ordinance-Establishing-New-Precinct-and-Polling-Place-New-River-Precinct-1707
 #### 760 Richmond City
 City of Richmond GIS. (2019, February 3). Election Districts. Retrieved from ftp://ftp.ci.richmond.va.us/GIS/Shapefiles/
+
+Richmond City Code art. III, § 9-57–124 (Code 1993) Retrieved from https://library.municode.com/va/richmond/codes/code_of_ordinances?nodeId=PTIICICO_CH9EL_ARTIIIPR
+
+Richmond City Code § 30-78–149 (Ord. No. 2011-215-2012-4, 1-9-2012). Retrieved from ftp://ftp.ci.richmond.va.us/Redistricting2011/ExhibitB/Certified%20Ordinance%20No%20%202011-215-2012-4.pdf
 #### 770 Roanoke City
 City of Roanoke GIS. (2019, August 5). Voting Precincts. Retrieved from ftp://ftp.roanokeva.gov/GIS/Shapefiles/
 
@@ -369,8 +373,10 @@ Staunton GIS Coordinator. (2017, November). Voting Wards. Retrieved from https:/
 City of Suffolk Registrar. (n.d.). Borough & Precinct Maps. Retrieved September 25, 2019, from http://www.suffolkva.us/854/Borough-Precinct-Maps
 #### 810 Virginia Beach City
 Virginia Beach Center for GIS. (2019, May 13). Precinct Boundaries. Retrieved from https://gis.data.vbgov.com/datasets/7cae00e39a684380b7aa912b3d6c9d55?layer=1
+
+Virginia Beach City Council. (March 17, 2015) Meeting Minutes Item # 64662, An ordinance to amend section 10-1 of the City Code. Retrieved from http://edocs.vbgov.com/WebLink/DocView.aspx?id=49708797&dbid=0&repo=CityClerk
 #### 820 Waynesboro City
-Waynesboro City Council. Election districts; voting places, 1–13 § (2017). Waynesboro, Virginia: Waynesboro Code of Ordinances. Retrieved from https://library.municode.com/va/waynesboro/codes/code_of_ordinances?nodeId=PTIICO_CH1GEPR_S1-13ELDIVOPL
+Election districts; voting places. Waynesboro City Code § 1–13 (Ord. No. 2011-69, 7-25-11). Retrieved from https://library.municode.com/va/waynesboro/codes/code_of_ordinances?nodeId=PTIICO_CH1GEPR_S1-13ELDIVOPL
 #### 830 Williamsburg City
 City of Williamsburg GIS Data Share. (2019, May 24). Voter Precinct by Parcel. Retrieved from https://data-williamsburg.opendata.arcgis.com/datasets/citygdb-dbo-votprecnctbyparcel
 #### 840 Winchester City
