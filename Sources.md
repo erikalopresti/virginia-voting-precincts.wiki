@@ -129,13 +129,13 @@ Frederick County Virginia Voter Registration Office. (n.d.). Frederick County Po
   
 Election Precincts, Boundaries. Frederick County Code art II, § 7-4 (amend. 5-25-2011) Retrieved from https://ecode360.com/8705083
 #### 071 Giles County
-
+Giles County Virginia Geographic Information System Office. (2019, August). Giles County WebGIS map, polling locations and precincts layers. Retrieved from https://www.webgis.net/va/Giles/
 #### 075 Goochland County
 Goochland County Virginia Official Electoral Map. (2013). Retrieved from https://www.goochlandva.us/DocumentCenter/View/477/Goochland-County-Voting-Districts-PDF
 
 Description of precincts. Goochland County Code § 2–64 (Ord. of 5-3-2011(1), § 1). Retrieved from https://library.municode.com/va/goochland_county/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIBOSUSCBOEL_DIV3PRPOPL_S2-64DEPR
 #### 077 Grayson County
-
+Grayson County Virginia WebGIS map, polling locations and precincts layers. (2019, July). Retrieved from https://www.webgis.net/va/grayson/
 #### 079 Greene County
 Thomas Jefferson Planning District Commission. (2011, June 14). Greene County Election Districts. Retrieved from https://www.greenecountyva.gov/forms/documents/voter-registration/164-greene-county-election-districts/file
 #### 081 Greensville County
@@ -253,7 +253,7 @@ Stafford County GIS Office. (2013, September 5). Stafford County Districts, Prec
 #### 181 Surry County
 Election districts, precincts, and places. Surry County Code § 8-19–62 (Ord. of 7-24-2003, § 6-44.2). Retrieved from https://library.municode.com/va/surry_county/codes/code_of_ordinances?nodeId=PTIGEOR_CH8EL_ARTIIELDIPRPL
 #### 183 Sussex County
-
+Sussex County Virginia Parcel Viewer [GIS map, voting districts layer]. (n.d.). Retrieved October 4, 2019 from http://gis.worldviewsolutions.com/Sussex/
 #### 185 Tazewell County
 Tazewell County GIS Viewer. (n.d.). Retrieved September 24, 2019, from http://gis.tazewellcounty.org/tazewellcountygis/
 #### 187 Warren County
