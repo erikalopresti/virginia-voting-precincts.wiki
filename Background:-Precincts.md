@@ -3,7 +3,6 @@
 [VTD (voting district) maps from the Decennial Census](#decennial-census)  
 [State redistricting](#state-redistricting)  
 [Precinct boundary changes by localities](#precinct-boundary-changes)  
-[Statewide maps between the decennial census](#statewide-maps-between-the-decennial-census)
 ### Precincts
 The Virginia Department of Elections reports election results by precinct, so is the smallest unit by which these results can be analyzed.  
 <p align="center">
@@ -36,7 +35,7 @@ As soon as census results are available, Virginia changes the boundaries for Con
 </p>  
 
 ### Precinct boundary changes
-In response to the state redistricting and population data from the census, each locality changes its precinct boundaries to match the new information. Most localities in Virginia produced a new precinct map between 2011-2012, which were used for the first time in the 2011 or 2012.
+In response to the state redistricting and population data from the census, each locality changes its precinct boundaries to match the new information. Most localities in Virginia produced a new precinct map between 2011-2012, which were used for the first time in the 2011 or 2012. Between each election, localities make changes as needed according to their population by merging, splitting, renaming, and shifting precinct boundaries.
 #### Suffolk City VA precincts 2010 vs 2012 
-![image](https://user-images.githubusercontent.com/20375915/66156127-1728b900-e5ef-11e9-8a3e-241e52f3772e.png)
-Between each election, localities make changes as needed according to their population by merging, splitting, renaming, and shifting precinct boundaries. Although many localities individually publish their new precinct maps, there is no update to the VTD map. It remains in effect to define district boundaries for the entire decade until a new one is produced for the next decennial census. For example, the Virginia House of Delegates has new court-ordered boundaries adopted on 29 Jan 2019 that are in effect for the 2019 November General Election. The precincts used in the wording to describe and map the new districts are the same 2010 VTD boundaries used to define the 2011 House of Delegates districts, even though the precincts are no longer used in practice by most localities for reporting election results.
+![image](https://user-images.githubusercontent.com/20375915/66156127-1728b900-e5ef-11e9-8a3e-241e52f3772e.png)  
+Although many localities individually publish their new precinct maps online, they must be searched for individually, and then converted to the same format to use together. There is no update to the decennial VTD map. It remains in effect to define district boundaries for the entire decade until a new one is produced for the next decennial census. For example, the Virginia House of Delegates has new court-ordered boundaries adopted on 29 Jan 2019 that are in effect for the 2019 November General Election. The precincts used in the wording to describe and map the new districts are the same 2010 VTD boundaries used to define the 2011 House of Delegates districts, even though the precincts are no longer used in practice by most localities for reporting election results.
