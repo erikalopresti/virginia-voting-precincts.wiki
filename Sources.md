@@ -51,7 +51,7 @@ Amherst County Voter Registration. (n.d.). Voter District Map (Revised). Retriev
 #### 011 Appomattox County
 Appomattox County Virginia 2011 Redistricting Map. (2011, April 25). Retrieved from http://www.appomattoxcountyva.gov/home/showdocument?id=40
   
-Election Districts. Appomatox County Code art II, § 3.2-9–12 (4-25-2011). Retrieved from https://ecode360.com/26829654
+Appomattox County Code art. II, § 3.2-9–12 (4-25-2011). Retrieved from https://ecode360.com/26829654
 #### 013 Arlington County
 Arlington County GIS Mapping Center. (2019, September 19). Arlington County, Va Voter Precinct Polygons. Retrieved from https://gisdata-arlgis.opendata.arcgis.com/datasets/voter-precinct-polygons
 #### 015 Augusta County
@@ -59,12 +59,11 @@ Augusta County Voter Registration. (2015). Magisterial Districts and Precincts 2
 #### 017 Bath County
 Central Shenandoah Planning District Commission, Bath County GIS map, magisterial districts layer. Retrieved October 1, 2019 from https://www.arcgis.com/apps/webappviewer/index.html?id=a7e1ed825b364a6d9412e26ad14af0c4  
 
-Precincts-names and polling places. Bath County Code § 9–5 (2016). Retrieved from http://www.bathcountyva.org/common/pages/DisplayFile.aspx?itemId=11784780  
-
+Bath County Code § 9–5 (5-10-2011). Retrieved from http://www.bathcountyva.org/common/pages/DisplayFile.aspx?itemId=11784780
 #### 019 Bedford County
 Bedford County GIS Department. (2018, August 2). Bedford County Voting Precincts. Retrieved from https://geohub-bedfordvagis.opendata.arcgis.com/datasets/voting-precincts
 #### 021 Bland County
-
+Bland County Code art. IV, 2-140 (Ord. of 6-30-86, § 6; Ord. No. 10-23-01; Ord. of 3-25-08(2); Ord. of 4-26-11; Amend. of 1-22-19). Retrieved from https://library.municode.com/va/bland_county/codes/code_of_ordinances?nodeId=CO_CH2AD_ARTIVEL_DIV2PRPOPL_S2-140ELDIPRBO
 #### 023 Botetourt County
 Botetourt County GIS Department. (2016, March). Botetourt County Virginia Voting Precincts. Retrieved from https://botetourtva.gov/botetourt/wp-content/uploads/2019/04/2016_Precincts_8x11.pdf
   
@@ -72,7 +71,7 @@ Botetourt County Virginia GIS Office. (2019, August). Botetourt County WebGIS, v
 #### 025 Brunswick County
 Brunswick County Virginia Board of Supervisors. (n.d.). Election District Map. Retrieved September 19, 2019, from https://www.brunswickco.com/government/board_of_supervisors/election_district_map
 #### 027 Buchanan County
-
+Buchanan County WebGIS map, districts layer. (2019, May). Retrieved from https://www.webgis.net/va/buchanan/
 #### 029 Buckingham County
 Buckingham County General Registrar and Elections. (2010). Voting Districts 2010. Retrieved from http://www.buckinghamcountyva.org/Docs/Registrar Docs/votingmapdistricts.jpg
 #### 031 Campbell County
@@ -84,7 +83,7 @@ Precinct boundaries. Caroline County Code § 5-6 (5-3-2011). Retrieved from http
 #### 035 Carroll County
 Carroll County Voter Registration. (2018). Voting districts and precinct maps. Retrieved from http://www.carrollcountyva.gov/residents_and_community_services/elections_and_voter_registration/county_voting_districts_and_precincts_maps.php
   
-Carroll County GIS map, voting districts layer. Retrieved from https://carrollcova.mapgeo.io/datasets/properties?abuttersDistance=100&latlng=36.74189%2C-80.762484&panel=themes&themes=%5B%22voting-districts%22%5D&zoom=11
+Carroll County GIS map, voting districts layer. (2019). Retrieved from https://carrollcova.mapgeo.io/datasets/properties?abuttersDistance=100&latlng=36.74189%2C-80.762484&panel=themes&themes=%5B%22voting-districts%22%5D&zoom=11
   
 Election Districts and Precincts. Carroll County Code § 29-1–8 (5-9-2011). Retrieved from https://ecode360.com/16059843
 #### 036 Charles City County
