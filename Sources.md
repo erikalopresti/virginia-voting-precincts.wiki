@@ -1,41 +1,41 @@
 ###	Individual Locality Resources
+###	Individual Locality Resources
 |001-069|071-141|143-570|580-840|
 |---|---|---|---|
-|[001 Accomack County](https://github.com/erikalopresti/virginia-voting-precincts/wiki/Sources#001-accomack-county)|[071 Giles County](#giles-county)|[143 Pittsylvania County](#pittsylvania-county)|[580 Covington City](#covington-city)|
-|[003 Albemarle County](#albemarle-county)|[073 Gloucester County](#gloucester-county)|[145 Powhatan County](#powhatan-county)|[590 Danville City](#danville-city)|
-|[005 Alleghany County](#alleghany-county)|[075 Goochland County](#goochland-county)|[147 Prince Edward County](#prince-edward-county)|[595 Emporia City](#emporia-city)|
-|[007 Amelia County](#amelia-county)|[077 Grayson County](#grayson-county)|[149 Prince George County](#prince-george-county)|[600 Fairfax City](#fairfax-city)|
-|[009 Amherst County](#amherst-county)|[079 Greene County](#greene-county)|[153 Prince William County](#prince-william-county)|[610 Falls Church City](#falls-church-city)|
-|[011 Appomattox County](#appomattox-county)|[081 Greensville County](#greensville-county)|[155 Pulaski County](#pulaski-county)|[620 Franklin City](#franklin-city)|
-|[013 Arlington County](#arlington-county)|[083 Halifax County](#halifax-county)|[157 Rappahannock County](#rappahannock-county)|[630 Fredericksburg City](#fredericksburg-city)|
-|[015 Augusta County](#augusta-county)|[085 Hanover County](#hanover-county)|[159 Richmond County](#richmond-county)|[640 Galax City](#galax-city)|
-|[017 Bath County](#bath-county)|[087 Henrico County](#henrico-county)|[161 Roanoke County](#roanoke-county)|[650 Hampton City](#hampton-city)|
-|[019 Bedford County](#bedford-county)|[089 Henry County](#henry-county)|[163 Rockbridge County](#rockbridge-county)|[660 Harrisonburg City](#harrisonburg-city)|
-|[021 Bland County](#bland-county)|[091 Highland County](#highland-county)|[165 Rockingham County](#rockingham-county)|[670 Hopewell City](#hopewell-city)|
-|[023 Botetourt County](#botetourt-county)|[093 Isle of Wight County](#isle-of-wight-county)|[167 Russell County](#russell-county)|[678 Lexington City](#lexington-city)|
-|[025 Brunswick County](#brunswick-county)|[095 James City County](#james-city-county)|[169 Scott County](#scott-county)|[680 Lynchburg City](#lynchburg-city)|
-|[027 Buchanan County](#buchanan-county)|[097 King and Queen County](#king-and-queen-county)|[171 Shenandoah County](#shenandoah-county)|[683 Manassas City](#manassas-city)|
-|[029 Buckingham County](#buckingham-county)|[099 King George County](#king-george-county)|[173 Smyth County](#smyth-county)|[685 Manassas Park City](#manassas-park-city)|
-|[031 Campbell County](#campbell-county)|[101 King William County](#king-william-county)|[175 Southampton County](#southampton-county)|[690 Martinsville City](#martinsville-city)|
-|[033 Caroline County](#caroline-county)|[103 Lancaster County](#lancaster-county)|[177 Spotsylvania County](#spotsylvania-county)|[700 Newport News City](#newport-news-city)|
-|[035 Carroll County](#carroll-county)|[105 Lee County](#lee-county)|[179 Stafford County](#stafford-county)|[710 Norfolk City](#norfolk-city)|
-|[036 Charles City County](#charles-city-county)|[107 Loudoun County](#loudoun-county)|[181 Surry County](#surry-county)|[720 Norton City](#norton-city)|
-|[037 Charlotte County](#charlotte-county)|[109 Louisa County](#louisa-county)|[183 Sussex County](#sussex-county)|[730 Petersburg City](#petersburg-city)|
-|[041 Chesterfield County](#chesterfield-county)|[111 Lunenburg County](#lunenburg-county)|[185 Tazewell County](#tazewell-county)|[735 Poquoson City](#poquoson-city)|
-|[043 Clarke County](#clarke-county)|[113 Madison County](#madison-county)|[187 Warren County](#warren-county)|[740 Portsmouth City](#portsmouth-city)|
-|[045 Craig County](#craig-county)|[115 Mathews County](#mathews-county)|[191 Washington County](#washington-county)|[750 Radford City](#radford-city)|
-|[047 Culpeper County](#culpeper-county)|[117 Mecklenburg County](#mecklenburg-county)|[193 Westmoreland County](#westmoreland-county)|[760 Richmond City](#richmond-city)|
-|[049 Cumberland County](#cumberland-county)|[119 Middlesex County](#middlesex-county)|[195 Wise County](#wise-county)|[770 Roanoke City](#roanoke-city)|
-|[051 Dickenson County](#dickenson-county)|[121 Montgomery County](#montgomery-county)|[197 Wythe County](#wythe-county)|[775 Salem City](#salem-city)|
-|[053 Dinwiddie County](#dinwiddie-county)|[125 Nelson County](#nelson-county)|[199 York County](#york-county)|[790 Staunton City](#staunton-city)|
-|[057 Essex County](#essex-county)|[127 New Kent County](#new-kent-county)|[510 Alexandria City](#alexandria-city)|[800 Suffolk City](#suffolk-city)|
-|[059 Fairfax County](#fairfax-county)|[131 Northampton County](#northampton-county)|[515 Bedford City](#bedford-city)|[810 Virginia Beach City](#virginia-beach-city)|
-|[061 Fauquier County](#fauquier-county)|[133 Northumberland County](#northumberland-county)|[520 Bristol City](#bristol-city)|[820 Waynesboro City](#waynesboro-city)|
-|[063 Floyd County](#floyd-county)|[135 Nottoway County](#nottoway-county)|[530 Buena Vista City](#buena-vista-city)|[830 Williamsburg City](#williamsburg-city)|
-|[065 Fluvanna County](#fluvanna-county)|[137 Orange County](#orange-county)|[540 Charlottesville City](#charlottesville-city)|[840 Winchester City](#winchester-city)|
-|[067 Franklin County](#franklin-county)|[139 Page County](#page-county)|[550 Chesapeake City](#chesapeake-city)||
-|[069 Frederick County](#frederick-county)|[141 Patrick County](#patrick-county)|[570 Colonial Heights City](#colonial-heights-city)||
-
+|[001 Accomack County](#001-accomack-county)|[071 Giles County](#071-giles-county)|[143 Pittsylvania County](#143-pittsylvania-county)|[580 Covington City](#580-covington-city)|
+|[003 Albemarle County](#003-albemarle-county)|[073 Gloucester County](#073-gloucester-county)|[145 Powhatan County](#145-powhatan-county)|[590 Danville City](#590-danville-city)|
+|[005 Alleghany County](#005-alleghany-county)|[075 Goochland County](#075-goochland-county)|[147 Prince Edward County](#147-prince-edward-county)|[595 Emporia City](#595-emporia-city)|
+|[007 Amelia County](#007-amelia-county)|[077 Grayson County](#077-grayson-county)|[149 Prince George County](#149-prince-george-county)|[600 Fairfax City](#600-fairfax-city)|
+|[009 Amherst County](#009-amherst-county)|[079 Greene County](#079-greene-county)|[153 Prince William County](#153-prince-william-county)|[610 Falls Church City](#610-falls-church-city)|
+|[011 Appomattox County](#011-appomattox-county)|[081 Greensville County](#081-greensville-county)|[155 Pulaski County](#155-pulaski-county)|[620 Franklin City](#620-franklin-city)|
+|[013 Arlington County](#013-arlington-county)|[083 Halifax County](#083-halifax-county)|[157 Rappahannock County](#157-rappahannock-county)|[630 Fredericksburg City](#630-fredericksburg-city)|
+|[015 Augusta County](#015-augusta-county)|[085 Hanover County](#085-hanover-county)|[159 Richmond County](#159-richmond-county)|[640 Galax City](#640-galax-city)|
+|[017 Bath County](#017-bath-county)|[087 Henrico County](#087-henrico-county)|[161 Roanoke County](#161-roanoke-county)|[650 Hampton City](#650-hampton-city)|
+|[019 Bedford County](#019-bedford-county)|[089 Henry County](#089-henry-county)|[163 Rockbridge County](#163-rockbridge-county)|[660 Harrisonburg City](#660-harrisonburg-city)|
+|[021 Bland County](#021-bland-county)|[091 Highland County](#091-highland-county)|[165 Rockingham County](#165-rockingham-county)|[670 Hopewell City](#670-hopewell-city)|
+|[023 Botetourt County](#023-botetourt-county)|[093 Isle of Wight County](#093-isle-of-wight-county)|[167 Russell County](#167-russell-county)|[678 Lexington City](#678-lexington-city)|
+|[025 Brunswick County](#025-brunswick-county)|[095 James City County](#095-james-city-county)|[169 Scott County](#169-scott-county)|[680 Lynchburg City](#680-lynchburg-city)|
+|[027 Buchanan County](#027-buchanan-county)|[097 King and Queen County](#097-king-and-queen-county)|[171 Shenandoah County](#171-shenandoah-county)|[683 Manassas City](#683-manassas-city)|
+|[029 Buckingham County](#029-buckingham-county)|[099 King George County](#099-king-george-county)|[173 Smyth County](#173-smyth-county)|[685 Manassas Park City](#685-manassas-park-city)|
+|[031 Campbell County](#031-campbell-county)|[101 King William County](#101-king-william-county)|[175 Southampton County](#175-southampton-county)|[690 Martinsville City](#690-martinsville-city)|
+|[033 Caroline County](#033-caroline-county)|[103 Lancaster County](#103-lancaster-county)|[177 Spotsylvania County](#177-spotsylvania-county)|[700 Newport News City](#700-newport-news-city)|
+|[035 Carroll County](#035-carroll-county)|[105 Lee County](#105-lee-county)|[179 Stafford County](#179-stafford-county)|[710 Norfolk City](#710-norfolk-city)|
+|[036 Charles City County](#036-charles-city-county)|[107 Loudoun County](#107-loudoun-county)|[181 Surry County](#181-surry-county)|[720 Norton City](#720-norton-city)|
+|[037 Charlotte County](#037-charlotte-county)|[109 Louisa County](#109-louisa-county)|[183 Sussex County](#183-sussex-county)|[730 Petersburg City](#730-petersburg-city)|
+|[041 Chesterfield County](#041-chesterfield-county)|[111 Lunenburg County](#111-lunenburg-county)|[185 Tazewell County](#185-tazewell-county)|[735 Poquoson City](#735-poquoson-city)|
+|[043 Clarke County](#043-clarke-county)|[113 Madison County](#113-madison-county)|[187 Warren County](#187-warren-county)|[740 Portsmouth City](#740-portsmouth-city)|
+|[045 Craig County](#045-craig-county)|[115 Mathews County](#115-mathews-county)|[191 Washington County](#191-washington-county)|[750 Radford City](#750-radford-city)|
+|[047 Culpeper County](#047-culpeper-county)|[117 Mecklenburg County](#117-mecklenburg-county)|[193 Westmoreland County](#193-westmoreland-county)|[760 Richmond City](#760-richmond-city)|
+|[049 Cumberland County](#049-cumberland-county)|[119 Middlesex County](#119-middlesex-county)|[195 Wise County](#195-wise-county)|[770 Roanoke City](#770-roanoke-city)|
+|[051 Dickenson County](#051-dickenson-county)|[121 Montgomery County](#121-montgomery-county)|[197 Wythe County](#197-wythe-county)|[775 Salem City](#775-salem-city)|
+|[053 Dinwiddie County](#053-dinwiddie-county)|[125 Nelson County](#125-nelson-county)|[199 York County](#199-york-county)|[790 Staunton City](#790-staunton-city)|
+|[057 Essex County](#057-essex-county)|[127 New Kent County](#127-new-kent-county)|[510 Alexandria City](#510-alexandria-city)|[800 Suffolk City](#800-suffolk-city)|
+|[059 Fairfax County](#059-fairfax-county)|[131 Northampton County](#131-northampton-county)|[515 Bedford City](#515-bedford-city)|[810 Virginia Beach City](#810-virginia-beach-city)|
+|[061 Fauquier County](#061-fauquier-county)|[133 Northumberland County](#133-northumberland-county)|[520 Bristol City](#520-bristol-city)|[820 Waynesboro City](#820-waynesboro-city)|
+|[063 Floyd County](#063-floyd-county)|[135 Nottoway County](#135-nottoway-county)|[530 Buena Vista City](#530-buena-vista-city)|[830 Williamsburg City](#830-williamsburg-city)|
+|[065 Fluvanna County](#065-fluvanna-county)|[137 Orange County](#137-orange-county)|[540 Charlottesville City](#540-charlottesville-city)|[840 Winchester City](#840-winchester-city)|
+|[067 Franklin County](#067-franklin-county)|[139 Page County](#139-page-county)|[550 Chesapeake City](#550-chesapeake-city)||
+|[069 Frederick County](#069-frederick-county)|[141 Patrick County](#141-patrick-county)|[570 Colonial Heights City](#570-colonial-heights-city)||
   
 #### 001 Accomack County
   Accomack County Department of Planning and Community Development. (2011, March 26). Accomack County Virginia Precincts and Polling Locations. Retrieved from https://www.co.accomack.va.us/departments/registrar/precincts-and-polling-locations
