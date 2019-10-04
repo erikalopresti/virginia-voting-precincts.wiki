@@ -127,7 +127,8 @@ Fluvanna County, VA Geographic Information System. (n.d.). Retrieved September 2
 #### 067 Franklin County
 Franklin County Virginia Precinct Maps. (n.d.). Retrieved September 19, 2019, from http://www.franklincountyva.gov/voter-registrar-precinct-maps
 #### 069 Frederick County
-Frederick County Virginia Voter Registration Office. (n.d.). Frederick County Polling Place. Retrieved September 19, 2019, from https://fredcogis.fcva.us/ElectionPollingPlace/  
+Frederick County Virginia Voter Registration Office. (n.d.). Frederick County Polling Place. Retrieved September 19, 2019, from https://fredcogis.fcva.us/ElectionPollingPlace/
+  
 Election Precincts, Boundaries. Frederick County Code art II, § 7-4 (amend. 5-25-2011) Retrieved from https://ecode360.com/8705083
 #### 071 Giles County
 
@@ -204,7 +205,8 @@ Precincts. Northumberland County Code art II, § 9-4–6 (2011). Retrieved from 
 #### 135 Nottoway County
 
 #### 139 Page County
-Page County GIS Office. (2017, April). Page County Voting District Maps. Retrieved from https://www.pagecounty.virginia.gov/309/Voting-District-Maps  
+Page County GIS Office. (2017, April). Page County Voting District Maps. Retrieved from https://www.pagecounty.virginia.gov/309/Voting-District-Maps
+  
 Election districts. Page County Code § 12-1–3 (4-19-2011). Retrieved from https://ecode360.com/9198416
 #### 141 Patrick County
 West Piedmont Planning District Commission. (2013, June). Patrick County Voting District & Precincts. Retrieved from https://www.co.patrick.va.us/content/uploads/PDF/2013%20Voting%20Precinct%20map.pdf
