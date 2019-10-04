@@ -1,5 +1,4 @@
 ###	Individual Locality Resources
-###	Individual Locality Resources
 |001-069|071-141|143-570|580-840|
 |---|---|---|---|
 |[001 Accomack County](#001-accomack-county)|[071 Giles County](#071-giles-county)|[143 Pittsylvania County](#143-pittsylvania-county)|[580 Covington City](#580-covington-city)|
