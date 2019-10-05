@@ -306,7 +306,9 @@ Manassas Park City Code § 2–2 (Ord. No. 15-1700-964 § 2, 2-24-15). Retrieved
 #### 700 Newport News City
 City of Newport News Virginia. (2019). Newport News Election Locations. Retrieved from https://nngov.maps.arcgis.com/apps/webappviewer/index.html?id=d0e4156f13434b6abded2affd5cdd1b4
 #### 710 Norfolk City
-City of Norfolk GIS. (2019, June 27). Election Precincts. Retrieved from http://norfolkgisdata-orf.opendata.arcgis.com/datasets/election-precincts
+City of Norfolk GIS. (2019, October 5). Election Precincts. Retrieved from http://norfolkgisdata-orf.opendata.arcgis.com/datasets/election-precincts
+
+Norfolk City Code art. III, § 14.1-49–62 (Ord. No. 47,294, § 5, 7-24-18). Retrieved from https://library.municode.com/va/norfolk/codes/code_of_ordinances?nodeId=COCI_CH14.1EL_ARTIIIPRBO
 #### 720 Norton City
 Norton City Code § 6-1–2 (Code 1975, § 1-7). Retrieved from https://library.municode.com/va/norton/codes/code_of_ordinances?nodeId=CO_CH6EL
 #### 730 Petersburg City
