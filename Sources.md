@@ -31,14 +31,20 @@ Central Shenandoah Planning District Commission, Bath County GIS map, magisteria
 Bath County Code § 9–5 (5-10-2011). Retrieved from http://www.bathcountyva.org/common/pages/DisplayFile.aspx?itemId=11784780
 #### 019 Bedford County
 Bedford County GIS Department. (2018, August 2). Bedford County Voting Precincts. Retrieved from https://geohub-bedfordvagis.opendata.arcgis.com/datasets/voting-precincts
+
+Bedford County Code art. III, § 6-42–45 (Ord. No. O082613-10, 8-26-2013; Ord. No. O031218-03, 3-12-2018; Ord. No. O051319-01, 5-13-2019).Retrieved from https://library.municode.com/va/bedford_county/codes/code_of_ordinances?nodeId=COCO_CH6EL_ARTIIIPRPOPL_DIV2PRBO
 #### 021 Bland County
 Bland County Code art. IV, 2-140 (Ord. of 6-30-86, § 6; Ord. No. 10-23-01; Ord. of 3-25-08(2); Ord. of 4-26-11; Amend. of 1-22-19). Retrieved from https://library.municode.com/va/bland_county/codes/code_of_ordinances?nodeId=CO_CH2AD_ARTIVEL_DIV2PRPOPL_S2-140ELDIPRBO
 #### 023 Botetourt County
-Botetourt County GIS Department. (2016, March). Botetourt County Virginia Voting Precincts. Retrieved from https://botetourtva.gov/botetourt/wp-content/uploads/2019/04/2016_Precincts_8x11.pdf
+Botetourt County GIS. (2016, March). Botetourt County Virginia Voting Precincts. Retrieved from https://botetourtva.gov/botetourt/wp-content/uploads/2019/04/2016_Precincts_8x11.pdf
   
-Botetourt County Virginia GIS Office. (2019, August). Botetourt County WebGIS, voting precincts layer. Retrieved from https://www.webgis.net/va/botetourtco/
+Botetourt County GIS. (2019, August). Botetourt County WebGIS, voting precincts layer. Retrieved from https://www.webgis.net/va/botetourtco/
+
+Botetourt County Code art. III, § 9-44–51 (Res. No. 01-05-10, 5-15-01; Res. No. 11-05-07, 5-24-11; Res. No. 15-02-06, 2-24-15; Res. No. 16-03-16, 3-22-16). Retrieved from https://library.municode.com/va/botetourt_county/codes/code_of_ordinances?nodeId=COCO_CH9EL_ARTIIIPRPOPL
 #### 025 Brunswick County
 Brunswick County Virginia Board of Supervisors. (n.d.). Election District Map. Retrieved September 19, 2019, from https://www.brunswickco.com/government/board_of_supervisors/election_district_map
+
+Brunswick County Code art. II, § 22-34. (Ord. of 6-15-2011(1), §§ 1, 5). Retrieved from https://library.municode.com/va/brunswick_county/codes/code_of_ordinances?nodeId=CO_CH22EL_ARTIIELDIPRPOPL_S22-34PRBO
 #### 027 Buchanan County
 Buchanan County WebGIS map, districts layer. (2019, May). Retrieved from https://www.webgis.net/va/buchanan/
 #### 029 Buckingham County
@@ -48,7 +54,7 @@ Campbell County GIS Office. (2019, July 2). Voting Precincts. Retrieved from htt
 #### 033 Caroline County
 Caroline County Election Districts and Precinct Boundaries. (2012, July 10). Retrieved from https://co.caroline.va.us/DocumentCenter/View/506/Election-District-Map-PDF
   
-Precinct boundaries. Caroline County Code § 5-6 (5-3-2011). Retrieved from https://ecode360.com/9727516
+Caroline County Code § 5-6 (5-3-2011). Retrieved from https://ecode360.com/9727516
 #### 035 Carroll County
 Carroll County Voter Registration. (2018). Voting districts and precinct maps. Retrieved from http://www.carrollcountyva.gov/residents_and_community_services/elections_and_voter_registration/county_voting_districts_and_precincts_maps.php
   
@@ -69,14 +75,20 @@ Election districts and precinct boundaries. Craig County Code § 18-26–11 (Ord
 Culpeper County Virginia Voting Precinct Map. (2019, March 6). Retrieved from http://www.voteinculpeper.info/map-expanded/
   
 Culpeper County OnlineGIS map, Retrieved from http://www.onlinegis.net/CulpeperCountyVA/Map.html
+
+Culpeper County Code § 7-2–8 (Ords. of 4-5-2011(2); 3-5-2013). Retrieved from https://library.municode.com/va/culpeper_county/codes/code_of_ordinances?nodeId=CD_ORD_CH7EL
 #### 049 Cumberland County
 Cumberland County Redistricting Committee. (2011). Cumberland County Magisterial District Map. Retrieved from https://www.cumberlandcounty.virginia.gov/sites/default/files/2017-10/Registrar_Redistricting_2010.pdf
+
+Cumberland County Code § 7 (Ord. of 3-12-2003(3); Ord. of 10-4-2005). Retrieved from https://library.municode.com/va/cumberland_county/codes/code_of_ordinances?nodeId=THCO_CH30EL
 #### 051 Dickenson County
 Dickenson County Code § 2-3 (Ord. Book No. 2, 8-23-2011). Retrieved from https://dickensonva.org/DocumentCenter/View/17/Ordinance-Book-2
 
 Dickenson County Board of Supervisors. (2013, February 23). Meeting Minutes. Retrieved from https://www.dickensonva.org/DocumentCenter/View/1655/BoS-Minutes---2013---0226
 #### 053 Dinwiddie County
 Dinwiddie County, Virginia 2012 Approved Precincts Based on 2010 Census Data. (2012). Retrieved from https://www.dinwiddieva.us/DocumentCenter/View/1592/Dinwiddie_Approved_Districts_2012
+
+Dinwiddie County Code § 8-3–4 (Ord. of 5-17-11, § 1; Ord. of 6-5-12, § 1). Retrieved from https://library.municode.com/va/dinwiddie_county/codes/code_of_ordinances?nodeId=COCO_CH8EL_S8-3PRAMNUPOPL
 #### 057 Essex County
 Middle Peninsula Planning District Commission. (2011, July 14). Essex County, Virginia New Voting Districts - 2011. Retrieved from http://www.essex-virginia.org/UserFiles/Servers/Server_62876/Image/Essex 2011 New Voting Districts - Area of Change 7-22-11.pdf
 #### 059 Fairfax County
@@ -85,10 +97,14 @@ Fairfax County Office of Elections. (2019). Polling Places. Retrieved from https
 Fairfax County Open Data. (2019, September 14). Voting Precincts. Retrieved from https://data-fairfaxcountygis.opendata.arcgis.com/datasets/7727de78b3984f4daa1ff0960d0da8cb_1
 #### 061 Fauquier County
 Fauquier County GIS. (2016, May 11). Voting Precincts Shapefile. Retrieved from ftp://vm-ftp.fauquiercounty.gov/
+
+Fauquier County Code § 7-3 (Ord. No. 12-3, 6-14-12). Retrieved from https://library.municode.com/va/fauquier_county/codes/code_of_ordinances?nodeId=COOR_CH7EL_S7-3SAREBO
 #### 063 Floyd County
 King Moore Professional GIS/IT Services. (2011). Floyd County Voting District Map. Retrieved from https://www.floydcova.org/departments/2011VotingDistrictMap.pdf
   
 Floyd County Mapping. Floyd County iGIS, voting districts and magisterial districts layers. Retrieved from http://floyd.interactivegis.com/index.php
+
+Floyd County Code art. II, § 22-31–32. (Ord. of 5-8-2001, § 1-2). Retrieved from https://library.municode.com/va/floyd_county/codes/code_of_ordinances?nodeId=PTICOOR_CH22EL_ARTIIDIBOPOPL
 #### 065 Fluvanna County
 Fluvanna County, VA Geographic Information System. (n.d.). Retrieved September 24, 2019, from https://www.webgis.net/va/fluvanna/
 #### 067 Franklin County
@@ -96,23 +112,33 @@ Franklin County Virginia Precinct Maps. (n.d.). Retrieved September 19, 2019, fr
 #### 069 Frederick County
 Frederick County Virginia Voter Registration Office. (n.d.). Frederick County Polling Place. Retrieved September 19, 2019, from https://fredcogis.fcva.us/ElectionPollingPlace/
   
-Election Precincts, Boundaries. Frederick County Code art II, § 7-4 (amend. 5-25-2011) Retrieved from https://ecode360.com/8705083
+Frederick County Code art II, § 7-4 (amend. 5-25-2011) Retrieved from https://ecode360.com/8705083
 #### 071 Giles County
 Giles County Virginia Geographic Information System Office. (2019, August). Giles County WebGIS map, polling locations and precincts layers. Retrieved from https://www.webgis.net/va/Giles/
+#### 73 Gloucester County
+Gloucester County Code § 7-40–48 (Ord. of 5-3-2011(1)). Retrieved from https://library.municode.com/va/gloucester_county/codes/code_of_ordinances?nodeId=CH7EL_ARTIIELDIPRPOPL_DIV2PRPOPL
+
 #### 075 Goochland County
 Goochland County Virginia Official Electoral Map. (2013). Retrieved from https://www.goochlandva.us/DocumentCenter/View/477/Goochland-County-Voting-Districts-PDF
 
-Description of precincts. Goochland County Code § 2–64 (Ord. of 5-3-2011(1), § 1). Retrieved from https://library.municode.com/va/goochland_county/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIBOSUSCBOEL_DIV3PRPOPL_S2-64DEPR
+Goochland County Code § 2–64 (Ord. of 5-3-2011(1), § 1). Retrieved from https://library.municode.com/va/goochland_county/codes/code_of_ordinances?nodeId=COOR_CH2AD_ARTIIBOSUSCBOEL_DIV3PRPOPL_S2-64DEPR
 #### 077 Grayson County
 Grayson County Virginia WebGIS map, polling locations and precincts layers. (2019, July). Retrieved from https://www.webgis.net/va/grayson/
+
 #### 079 Greene County
 Thomas Jefferson Planning District Commission. (2011, June 14). Greene County Election Districts. Retrieved from https://www.greenecountyva.gov/forms/documents/voter-registration/164-greene-county-election-districts/file
+
+Greene County Code art. II, § 35-54 (Ord. of 6-14-2011). Retrieved from https://library.municode.com/va/greene_county/codes/code_of_ordinances?nodeId=CO_CH35EL_ARTIIBOLIELDI_S35-54BOELDI
 #### 081 Greensville County
 Greensville County Geographic Information Systems. (2019, September). Retrieved from https://www.webgis.net/va/greensville/
+
+Greensville County Code § 7-2 (Amd. of 5-16-2011). Retrieved from https://library.municode.com/va/greensville_county/codes/code_of_ordinances?nodeId=COCO_CH7EL_S7-2POPLPR
 #### 083 Halifax County
 Halifax County Voter Registrar. (2011, April 5). Voting Precincts & Election Districts. Retrieved from https://www.halifaxcountyva.gov/?SEC=E3E00860-36AA-48CE-87F1-36994BCF345A
   
 Halifax County GIS/Mapping Department. (2019, July). Halifax County WebGIS map, precincts layer. Retrieved from https://www.webgis.net/va/halifax/
+
+Halifax County Code art. II, § 14-43–54 (Code 2000, § 6-5.6; Ord. No. 2011-52, § 3, 4-18-2011; Ord. No. 2017-2, § 3, 9-5-2017). Retrieved from https://library.municode.com/va/halifax_county/codes/code_of_ordinances?nodeId=COOR_CH14EL_ARTIIIELPR
 #### 085 Hanover County
 Hanover County GIS. (2015). Hanover County Voting Precinct Map. Retrieved from https://www.hanovercounty.gov/DocumentCenter/View/1373/Hanover-County-Election-Districts-Map-PDF
 #### 087 Henrico County
@@ -123,6 +149,8 @@ Henry County Board of Supervisors. (2011, January 2). Organizational Meeting Min
 Central Shenandoah Planning District Commission. (2010, June). County of Highland - Magisterial Districts. Retrieved from http://www.highlandcova.org/Compmaps/1 - Magisterial Districts.pdf
 #### 093 Isle Of Wight County
 Isle of Wight County – Election Districts, Precincts, and Polling Locations. (n.d.). Retrieved from http://www.co.isle-of-wight.va.us/voter-registration/districts-precincts-and-polling-locations/
+
+Isle of Wight County Code § 5-12 (Ord . No. 2011-7-C, 4-21-2011; 5-21-2015). Retrieved from https://library.municode.com/va/isle_of_wight_county/codes/code_of_ordinances?nodeId=CH5EL_ARTIIIPR_S5-12BO
 #### 095 James City County
 James City County Voting Precincts. (2019, March 12). Retrieved September 19, 2019, from https://opendata-jcc.opendata.arcgis.com/datasets/b61f172ab29e4db38d3ac7c9e6015d83_26
 
@@ -220,7 +248,7 @@ Spotsylvania County, Virginia Voting District Maps. (n.d.). Retrieved September 
 #### 179 Stafford County
 Stafford County GIS Office. (2013, September 5). Stafford County Districts, Precincts & Polling Locations. Retrieved from https://staffordcountyva.gov/DocumentCenter/View/1074/New-Election-Districts-Precincts
 #### 181 Surry County
-Election districts, precincts, and places. Surry County Code § 8-19–62 (Ord. of 7-24-2003, § 6-44.2). Retrieved from https://library.municode.com/va/surry_county/codes/code_of_ordinances?nodeId=PTIGEOR_CH8EL_ARTIIELDIPRPL
+Surry County Code § 8-19–62 (Ord. of 7-24-2003, § 6-44.2). Retrieved from https://library.municode.com/va/surry_county/codes/code_of_ordinances?nodeId=PTIGEOR_CH8EL_ARTIIELDIPRPL
 #### 183 Sussex County
 Sussex County Virginia Parcel Viewer [GIS map, voting districts layer]. (n.d.). Retrieved October 4, 2019 from http://gis.worldviewsolutions.com/Sussex/
 #### 185 Tazewell County
@@ -268,7 +296,7 @@ City of Colonial Heights Virginia Voting Precincts Map. (2012, June 25). Retriev
 
 Colonial Heights Virginia City Code § 23-2–6 (Ord. 94-20, 11-7-1994). Retrieved from https://ecode360.com/9337960
 #### 580 Covington City
-Electoral district boundaries. Covington City Code art. II, § 16–21 (Code 1992, § 11-28; Ord. No. O-91-08, § 1, 5-14-1991). Retrieved from https://library.municode.com/va/covington/codes/code_of_ordinances?nodeId=PTIICOOR_CH16EL_ARTIIELDI_S16-21ELDIBO
+Covington City Code art. II, § 16–21 (Code 1992, § 11-28; Ord. No. O-91-08, § 1, 5-14-1991). Retrieved from https://library.municode.com/va/covington/codes/code_of_ordinances?nodeId=PTIICOOR_CH16EL_ARTIIELDI_S16-21ELDIBO
 #### 595 Emporia City
 City of Emporia Voter Registrar. (n.d.). Emporia Voting Districts. Retrieved September 26, 2019, from https://www.ci.emporia.va.us/sites/emporiava/files/uploads/votingdistricts.pdf
 #### 600 Fairfax City
@@ -346,7 +374,7 @@ Virginia Beach Center for GIS. (2019, May 13). Precinct Boundaries. Retrieved fr
 
 Virginia Beach City Council. (March 17, 2015) Meeting Minutes Item # 64662, An ordinance to amend section 10-1 of the City Code. Retrieved from http://edocs.vbgov.com/WebLink/DocView.aspx?id=49708797&dbid=0&repo=CityClerk
 #### 820 Waynesboro City
-Election districts; voting places. Waynesboro City Code § 1–13 (Ord. No. 2011-69, 7-25-11). Retrieved from https://library.municode.com/va/waynesboro/codes/code_of_ordinances?nodeId=PTIICO_CH1GEPR_S1-13ELDIVOPL
+Waynesboro City Code § 1–13 (Ord. No. 2011-69, 7-25-11). Retrieved from https://library.municode.com/va/waynesboro/codes/code_of_ordinances?nodeId=PTIICO_CH1GEPR_S1-13ELDIVOPL
 #### 830 Williamsburg City
 City of Williamsburg GIS Data Share. (2019, May 24). Voter Precinct by Parcel. Retrieved from https://data-williamsburg.opendata.arcgis.com/datasets/citygdb-dbo-votprecnctbyparcel
 #### 840 Winchester City
