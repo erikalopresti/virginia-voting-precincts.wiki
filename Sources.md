@@ -4,7 +4,7 @@
 [A](#001-accomack-county) - [B](#017-bath-county) - [C](#031-campbell-county) - [D](#051-dickenson-county) - [E](#057-essex-county) - [F](#059-fairfax-county) - [G](#071-giles-county) - [H](#083-halifax-county) - [I](#093-isle-of-wight-county) - [J](#095-james-city-county) - [K](#097-king-and-queen-county) - [L](#103-lancaster-county) - [M](#113-madison-county) - [N](#125-nelson-county) - [O](#137-orange-county) - [P](#139-page-county) - [R](#157-rappahannock-county) - [S](#169-scott-county) - [T](#185-tazewell-county) - [W](#187-warren-county) - [Y](#199-york-county)
 #### Independent Cities
 [A](#510-alexandria-city) - [B](#515-bedford-city) - [C](#540-charlottesville-city) - [D](#590-danville-city) - [E](#595-emporia-city) - [F](#600-fairfax-city) - [G](#640-galax-city) - [H](#650-hampton-city) - [L](#678-lexington-city) - [M](#683-manassas-city) - [N](#700-newport-news-city) - [P](#730-petersburg-city) - [R](#750-radford-city) - [S](#775-salem-city) - [V](#810-virginia-beach-city) - [W](#820-waynesboro-city)
-#### Index
+### Full Index
 [Full Locality Index](#full-locality-index)
 ***  
 #### 001 Accomack County
@@ -20,6 +20,8 @@ Amelia County Redistricting Committee. (2011, May 2). Voting District Map. Retri
 #### 009 Amherst County
 Amherst County Voter Registration. (n.d.). Voter District Map (Revised). Retrieved September 26, 2019, from https://www.countyofamherst.com/egov/documents/1425326147_07445.pdf
 #### 011 Appomattox County
+Appomattox County, Virginia. (n.d.). Amherst Web LoGIStics, voting precincts 2011 [map layer].Retrieved from https://amherstgis.timmons.com
+
 Appomattox County Virginia 2011 Redistricting Map. (2011, April 25). Retrieved from http://www.appomattoxcountyva.gov/home/showdocument?id=40
   
 Appomattox County Code art. II, § 3.2-9–12 (4-25-2011). Retrieved from https://ecode360.com/26829654
@@ -118,8 +120,9 @@ Frederick County Code art II, § 7-4 (amend. 5-25-2011) Retrieved from https://e
 #### 071 Giles County
 Giles County Virginia Geographic Information System Office. (2019, August). Giles County WebGIS map, polling locations and precincts layers. Retrieved from https://www.webgis.net/va/Giles/
 #### 73 Gloucester County
-Gloucester County Code § 7-40–48 (Ord. of 5-3-2011(1)). Retrieved from https://library.municode.com/va/gloucester_county/codes/code_of_ordinances?nodeId=CH7EL_ARTIIELDIPRPOPL_DIV2PRPOPL
+Gloucester County Virginia GIS. (n.d.). Gloucester Web LoGIStics, voting precincts [map layer].Retrieved from https://gloucestergis.timmons.com
 
+Gloucester County Code § 7-40–48 (Ord. of 5-3-2011(1)). Retrieved from https://library.municode.com/va/gloucester_county/codes/code_of_ordinances?nodeId=CH7EL_ARTIIELDIPRPOPL_DIV2PRPOPL
 #### 075 Goochland County
 Goochland County Virginia Official Electoral Map. (2013). Retrieved from https://www.goochlandva.us/DocumentCenter/View/477/Goochland-County-Voting-Districts-PDF
 
@@ -159,6 +162,8 @@ James City County Voting Precincts. (2019, March 12). Retrieved September 19, 20
 James City County GIS Office. (2017, July 10). Voting Precincts State Senate and House Districts. Retrieved from https://jamescitycountyva.gov/DocumentCenter/View/459/Precincts--House-Districts-Map-PDF
 #### 097 King & Queen County
 King & Queen County Registrar. (n.d.). Precincts and Polling Places. Retrieved September 19, 2019, from http://www.kingandqueenco.net/html/Govt/registrar.html
+
+King and Queen County Virginia Zoning & Planning. (n.d.). King and Queen Web LoGIStics, voting districts [map layer].Retrieved from https://kingandqueengis.timmons.com
 #### 099 King George County
 King George County GIS. (2019, March 4). Voting Precinct. Retrieved from https://data-king-george.opendata.arcgis.com/datasets/voting-precinct
   
@@ -174,14 +179,17 @@ Loudoun County Open Data Group. (2019, April 9). Loudoun Election Precincts. Ret
   
 Loudoun County Code § 209 (Ord. 18-12, 6-13-18) Voting precincts and polling places. Retrieved from http://library.amlegal.com/nxt/gateway.dll/Virginia/loudounco_va/parttwo-administrationcode/titletwo-generalprovisions/chapter209votingprecinctsandpollingplace?f=templates$fn=default.htm$3.0$vid=amlegal:loudounco_va$anc=JD_Chapter209
 #### 109 Louisa County
+Louisa County, Virginia. (n.d.). Louisa Web LoGIStics, voting precincts [map layer].Retrieved from https://louisagis.timmons.com
+
 Louisa County Voter Registrar. (2017, November 20). Voting Districts and Precincts. Retrieved from https://www.louisacounty.com/1142/Voting-Districts-and-Precincts
 #### 111 Lunenburg County
-Timmons Group Web LoGIStics. (n.d.). Lunenburg Web LoGIStics, District Boundaries. Retrieved September 26, 2019, from https://lunenburggis.timmons.com/#/mwl
+Lunenburg County, Virginia. (n.d.). Lunenburg Web LoGIStics, district boundaries [map layer]. Retrieved from https://lunenburggis.timmons.com
 #### 113 Madison County
 Madison County WebGIS map, voting districts and polling places layers. Retrieved from https://www.webgis.net/va/Madison/
 #### 115 Mathews County
 Mathews County Voter Registrar. (n.d.). Mathews County, VA Voting Precincts. Retrieved September 19, 2019, from http://www.mathewscountyva.gov/government/voter-registrar-s-office/precinct-information
-  
+
+Mathews County, Virginia. (n.d.). Mathews County Web LoGIStics, voting dstricts [map layer].Retrieved from https://mathewsgis.timmons.com  
 Boundaries of precincts. Mathews County Code § 44-5 (Code 1971 § 3, 6-1-1971). Retrieved from https://ecode360.com/8426450
 #### 117 Mecklenburg County
 Mecklenburg County Registrar’s Office. (2011). Mecklenburg County, Virginia Voter District Map 2011. Retrieved from https://www.mecklenburgva.com/voter-district-map.aspx
@@ -200,7 +208,8 @@ Northampton County Code § 32.01 (Am. Ord. passed 7-10-2018). Retrieved from htt
 #### 133 Northumberland County
 Northumberland County Code art II, § 9-4–6 (2011). Retrieved from https://ecode360.com/7758605
 #### 135 Nottoway County
-
+#### 137 Orange County
+Orange County, Virginia. (n.d.). Orange Web LoGIStics, voting dstricts [map layer].Retrieved from https://orange.gis.timmons.com
 #### 139 Page County
 Page County GIS Office. (2017, April). Page County Voting District Maps. Retrieved from https://www.pagecounty.virginia.gov/309/Voting-District-Maps
   
@@ -238,6 +247,8 @@ Rockingham County Code § 6A-6–7 (Ord. No. PCO 18-10, 8-8-2018). Retrieved fro
 #### 169 Scott County
 Scott County Virginia E-911/GIS. (n.d.). Scott County election precincts. Retrieved September 26, 2019, from http://www.scottcountyva.com/ScottCountyElectionPrecincts.pdf
 #### 171 Shenandoah County
+Shenandoah County Virginia GIS. (n.d.). Shenandoah Web LoGIStics, voting precincts [map layer].Retrieved from https://www.shenandoahgis.org
+
 Shenandoah County GIS. (2013, November 18). Election Districts & Precinct Boundaries. Retrieved from http://shenandoahcountyva.us/voting/wp-content/uploads/sites/18/2013/11/ElectionPrecinctsDistricts2014map_11x17.pdf  
 
 Election districts. Shenandoah County Code § 12-1–6 (Ord. No. 2011-06, 6-14-2011). Retrieved from https://ecode360.com/9738748
@@ -256,6 +267,8 @@ Sussex County Virginia Parcel Viewer [GIS map, voting districts layer]. (n.d.). 
 #### 185 Tazewell County
 Tazewell County GIS Viewer. (n.d.). Retrieved September 24, 2019, from http://gis.tazewellcounty.org/tazewellcountygis/
 #### 187 Warren County
+Warren County, Virginia. (2019, April 5).Warren Web LoGIStics, precincts [map layer].Retrieved from https://www.warrengis.org
+
 Warren County GIS Office. (2015). Warren County, VA Election Districts. Retrieved from https://www.warrencountyva.net/images/Voter_Locations__Precincts_2015.pdf
   
 Precincts, Boundaries. Warren County Code art II, § 16-7.1 (5-10-2011). Retrieved from https://ecode360.com/15300677
@@ -342,6 +355,8 @@ Norfolk City Code art. III, § 14.1-49–62 (Ord. No. 47,294, § 5, 7-24-18). Re
 #### 720 Norton City
 Norton City Code § 6-1–2 (Code 1975, § 1-7). Retrieved from https://library.municode.com/va/norton/codes/code_of_ordinances?nodeId=CO_CH6EL
 #### 730 Petersburg City
+City of Petersburg Virginia GIS Office. (n.d.). Petersburg Web LoGIStics, wards [map layer].Retrieved from https://petersburggis.timmons.com
+
 City of Petersburg, VA Ward Map and Polling Centers. (n.d.). Retrieved from http://www.petersburg-va.org/DocumentCenter/View/4671/WardMap
 #### 735 Poquoson City
 Poquoson City Code § 30–1 (Code 1982, § 8-1). Retrieved from https://library.municode.com/va/poquoson/codes/code_of_ordinances?nodeId=PTIICOOR_CH30EL_S30-1PR
