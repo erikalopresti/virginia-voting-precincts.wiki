@@ -352,9 +352,9 @@ Ordinance Establishing New Precinct and Polling Place (New River Precinct). (201
 #### 760 Richmond City
 City of Richmond GIS. (2019, February 3). Election Districts. Retrieved from ftp://ftp.ci.richmond.va.us/GIS/Shapefiles/
 
-Richmond City Code art. III, § 9-57–124 (Code 1993) Retrieved from https://library.municode.com/va/richmond/codes/code_of_ordinances?nodeId=PTIICICO_CH9EL_ARTIIIPR
+Richmond City Code art. III, § 9-59–124 (Code 2015) Retrieved from https://library.municode.com/va/richmond/codes/code_of_ordinances?nodeId=PTIICICO_CH9EL_ARTIIIPR
 
-Richmond City Code § 30-78–149 (Ord. No. 2011-215-2012-4, 1-9-2012). Retrieved from ftp://ftp.ci.richmond.va.us/Redistricting2011/ExhibitB/Certified%20Ordinance%20No%20%202011-215-2012-4.pdf
+Richmond City Code § 30-78–149 (Code 2004, Ord. No. 2011-215-2012-4, 1-9-2012). Retrieved from ftp://ftp.ci.richmond.va.us/Redistricting2011/ExhibitB/Certified%20Ordinance%20No%20%202011-215-2012-4.pdf
 #### 770 Roanoke City
 City of Roanoke GIS. (2019, August 5). Voting Precincts. Retrieved from ftp://ftp.roanokeva.gov/GIS/Shapefiles/
 
