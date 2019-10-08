@@ -284,6 +284,10 @@ Page County Code § 12-1–3 (4-19-2011). Retrieved from https://ecode360.com/91
 ***
 #### 141 - Patrick County
 West Piedmont Planning District Commission. (2013, June). Patrick County Voting District & Precincts. Retrieved from https://www.co.patrick.va.us/content/uploads/PDF/2013%20Voting%20Precinct%20map.pdf
+
+Reapportionment of Election Districts of Patrick County, Virginia. (2011, April 11). https://www.co.patrick.va.us/content/uploads/PDF/Ordinances/Election%20Districts/election_districts_reapportionment.pdf
+
+Patrick County Code. (1971). Retrieved from https://www.co.patrick.va.us/content/uploads/PDF/Ordinances/Election%20Precincts/election_precincts_combined_files.pdf
 ***
 #### 143 - Pittsylvania County
 Whitt, T. (2011, August 10). Pittsylvania County Polling Precincts - 2011. Retrieved from https://www.pittsylvaniacountyva.gov/DocumentCenter/View/285/Polling-Precincts-PDF
@@ -449,6 +453,8 @@ Hampton, Virginia 2nd and 3rd Congressional Districts. (2014, October 6). Retrie
 ***
 #### 660 - Harrisonburg City
 City of Harrisonburg, Virginia Voter Registrar. (n.d.). Voting Districts & Precincts. Retrieved September 25, 2019, from https://harrisonburg.maps.arcgis.com/apps/webappviewer/index.html?id=76fd384bc4c54343b366478566191928
+
+Code of the city of Harrisonburg, Virginia § 1-1–12 (Ord. of 5-10-11(1); Ord. of 9-8-15, eff. 12-31-2015). Retrieved from https://library.municode.com/va/harrisonburg/codes/code_of_ordinances?nodeId=PTIITHCOGEOR_TIT1GEPR_CH1USCOPE_S1-1-12ELDIVOPL
 ***
 #### 670 - Hopewell City
 Code of the city of Hopewell, Virginia art. II, § 13-21–28 (Ord. No. 2011-15, 10-18-11). Hopewell, Virginia: Hopewell Code of Ordinances. Retrieved from https://library.municode.com/va/hopewell/codes/code_of_ordinances?nodeId=COCI_CH13EL_ARTIIELDI
